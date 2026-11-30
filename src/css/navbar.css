@@ -1,0 +1,152 @@
+/* NAVBAR */
+
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: transparent;
+  border: none;
+}
+
+.navbar-container {
+  width: 100%;
+  max-width: 1440px;
+  height: 65px;
+  margin: auto;
+  padding: 0 5%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LOGO */
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.navbar-logo img {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+}
+
+/* NAV LINKS */
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-link {
+  position: relative;
+  color: #CCA402;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active-link {
+  color: #ffffff;
+}
+
+/* RESERVE BUTTON */
+
+.navbar-reserve {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #CCA402;
+  color: #000000;
+
+  padding: 10px 23px;
+  border-radius: 30px;
+
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.navbar-reserve:hover {
+  background: #e4bd20;
+  transform: translateY(-2px);
+}
+
+.mobile-reserve,
+.navbar-toggle {
+  display: none;
+}
+
+/* TABLET & MOBILE */
+
+@media (max-width: 768px) {
+  .navbar-container {
+    height: 65px;
+    padding: 0 5%;
+  }
+
+  .navbar-logo img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .desktop-reserve {
+    display: none;
+  }
+
+  .navbar-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+    border: none;
+    color: #CCA402;
+    cursor: pointer;
+    padding: 5px;
+  }
+
+  .navbar-links {
+    position: absolute;
+    top: 65px;
+    left: 0;
+    width: 100%;
+
+    background: rgba(0, 0, 0, 0.96);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+
+    padding: 25px 20px;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+
+    transition: all 0.3s ease;
+  }
+
+  .navbar-links.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .mobile-reserve {
+    display: inline-flex;
+  }
+}
