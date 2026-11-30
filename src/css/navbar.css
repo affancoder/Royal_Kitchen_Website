@@ -1,13 +1,15 @@
 /* NAVBAR */
 
 .navbar {
-  position: absolute;
+  position: fixed;
   top: 0;
   left: 0;
+  right: 0;
   width: 100%;
-  z-index: 1000;
-  background: transparent;
+  z-index: 10000;
+  background: rgba(0, 0, 0, 0.92);
   border: none;
+  transition: background 0.3s ease;
 }
 
 .navbar-container {
@@ -36,7 +38,7 @@
   object-fit: contain;
 }
 
-/* NAV LINKS */
+/* NAVIGATION LINKS */
 
 .navbar-links {
   display: flex;
@@ -45,20 +47,42 @@
 }
 
 .nav-link {
-  position: relative;
+  position: sticky;
   color: #CCA402;
   text-decoration: none;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 500;
   transition: color 0.3s ease;
+  font-weight: 700;
 }
 
-.nav-link:hover,
-.nav-link.active-link {
-  color: #ffffff;
+/* HOVER */
+
+.nav-link:hover {
+  color: #cca402;
 }
 
-/* RESERVE BUTTON */
+/* ACTIVE UNDERLINE */
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -7px;
+
+  width: 0;
+  height: 2px;
+
+  background: #ffffff;
+  transition: width 0.3s ease;
+}
+
+.nav-link.active-link::after {
+  width: 100%;
+  background: #cca402;
+}
+
+/* RESERVATION BUTTON */
 
 .navbar-reserve {
   display: inline-flex;
@@ -81,17 +105,21 @@
 
 .navbar-reserve:hover {
   background: #e4bd20;
+  color: #000000;
   transform: translateY(-2px);
 }
+
+/* MOBILE CONTROLS */
 
 .mobile-reserve,
 .navbar-toggle {
   display: none;
 }
 
-/* TABLET & MOBILE */
+/* TABLET AND MOBILE */
 
 @media (max-width: 768px) {
+
   .navbar-container {
     height: 65px;
     padding: 0 5%;
@@ -106,6 +134,8 @@
     display: none;
   }
 
+  /* MENU TOGGLE */
+
   .navbar-toggle {
     display: flex;
     align-items: center;
@@ -117,6 +147,8 @@
     cursor: pointer;
     padding: 5px;
   }
+
+  /* MOBILE NAVIGATION */
 
   .navbar-links {
     position: absolute;
@@ -135,6 +167,7 @@
 
     opacity: 0;
     visibility: hidden;
+    pointer-events: none;
     transform: translateY(-10px);
 
     transition: all 0.3s ease;
@@ -143,10 +176,15 @@
   .navbar-links.active {
     opacity: 1;
     visibility: visible;
+    pointer-events: auto;
     transform: translateY(0);
   }
 
   .mobile-reserve {
     display: inline-flex;
+  }
+
+  .nav-link::after {
+    bottom: -6px;
   }
 }

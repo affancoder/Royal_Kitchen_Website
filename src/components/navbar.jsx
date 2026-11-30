@@ -1,5 +1,5 @@
 
-import React, { useState } from "react";
+import { useState } from "react";
 import { NavLink, Link } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import "../css/navbar.css";
@@ -15,7 +15,9 @@ const Navbar = () => {
     { name: "Contact", path: "/contact" },
   ];
 
-  const closeMenu = () => setMenuOpen(false);
+  const closeMenu = () => {
+    setMenuOpen(false);
+  };
 
   return (
     <header className="navbar">
@@ -45,6 +47,7 @@ const Navbar = () => {
             </NavLink>
           ))}
 
+          {/* MOBILE RESERVATION BUTTON */}
           <Link
             to="/reservation"
             className="navbar-reserve mobile-reserve"
@@ -54,19 +57,23 @@ const Navbar = () => {
           </Link>
         </nav>
 
-        {/* RESERVATION BUTTON */}
-        <Link to="/reservation" className="navbar-reserve desktop-reserve">
+        {/* DESKTOP RESERVATION BUTTON */}
+        <Link
+          to="/reservation"
+          className="navbar-reserve desktop-reserve"
+        >
           Reserve Table
         </Link>
 
-        {/* MOBILE MENU */}
+        {/* MOBILE MENU BUTTON */}
         <button
           className="navbar-toggle"
-          onClick={() => setMenuOpen(!menuOpen)}
+          onClick={() => setMenuOpen((prev) => !prev)}
           aria-label="Toggle navigation"
           aria-expanded={menuOpen}
+          type="button"
         >
-          {menuOpen ? <X /> : <Menu />}
+          {menuOpen ? <X size={25} /> : <Menu size={25} />}
         </button>
 
       </div>

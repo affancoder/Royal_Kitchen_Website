@@ -1,16 +1,12 @@
 import { Link } from "react-router-dom";
-import {
-  Facebook,
-  Instagram,
-  Youtube,
-} from "lucide-react";
-
 import "../css/footer.css";
 
 const Footer = () => {
   const handleSubscribe = (e) => {
     e.preventDefault();
+
     alert("Thank you for subscribing to Royal News Letter!");
+
     e.target.reset();
   };
 
@@ -21,6 +17,7 @@ const Footer = () => {
 
         {/* BRAND */}
         <div className="footer-brand">
+
           <Link to="/" className="footer-logo-link">
             <img
               src="/images/logo/logo.png"
@@ -31,39 +28,46 @@ const Footer = () => {
 
           <p>
             Elevate your senses with impeccable hospitality,
-            exclusive private dining, and masterless catering.
+            exclusive private dining, and masterful catering.
           </p>
+
         </div>
 
         {/* QUICK LINKS */}
         <div className="footer-column">
+
           <h4>Quick Links</h4>
 
           <Link to="/">Home</Link>
           <Link to="/services">Catering Services</Link>
           <Link to="/menu">Dining</Link>
-          <Link to="/about">About us</Link>
+          <Link to="/about">About Us</Link>
           <Link to="/contact">Contact</Link>
+
         </div>
 
         {/* EXPLORE */}
         <div className="footer-column">
+
           <h4>Explore</h4>
 
           <a href="#location">Location</a>
           <Link to="/menu">Online</Link>
-          <span>Licenced</span>
+          <span>Licensed</span>
           <Link to="/terms">Terms & Policy</Link>
+
         </div>
 
         {/* NEWSLETTER */}
         <div className="footer-newsletter">
+
           <h4>Royal News Letter</h4>
 
           <form
             className="newsletter-form"
             onSubmit={handleSubscribe}
           >
+
             <input
               type="email"
               placeholder="Subscribe"
@@ -74,9 +78,13 @@ const Footer = () => {
             <button type="submit">
               Join
             </button>
+
           </form>
 
-          <h4 className="social-title">Social Platforms</h4>
+          {/* SOCIAL PLATFORMS */}
+          <h4 className="social-title">
+            Social Platforms
+          </h4>
 
           <div className="footer-socials">
 
@@ -86,7 +94,7 @@ const Footer = () => {
               rel="noopener noreferrer"
               aria-label="Facebook"
             >
-              <Facebook />
+              f
             </a>
 
             <a
@@ -95,7 +103,7 @@ const Footer = () => {
               rel="noopener noreferrer"
               aria-label="Instagram"
             >
-              <Instagram />
+              IG
             </a>
 
             <a
@@ -104,20 +112,24 @@ const Footer = () => {
               rel="noopener noreferrer"
               aria-label="YouTube"
             >
-              <Youtube />
+              ▶
             </a>
 
           </div>
+
         </div>
 
       </div>
 
       {/* COPYRIGHT */}
       <div className="footer-bottom">
+
         <p>
-          © 2026 The Royal Kitchen & Caterer. All Rights Reserved.
+          © 2026 The Royal Kitchen & Caterer.
+          All Rights Reserved.
           Crafted for Regal Dining Experiences.
         </p>
+
       </div>
 
     </footer>

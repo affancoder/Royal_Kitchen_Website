@@ -1,3 +1,4 @@
+
 /* FOOTER */
 
 .footer {
@@ -139,23 +140,22 @@
 }
 
 .footer-socials a {
-  width: 27px;
-  height: 27px;
+  width: 30px;
+  height: 30px;
 
   display: flex;
   justify-content: center;
   align-items: center;
 
-  color: #ffffff;
+  color: #000000;
   background: #CCA402;
   border-radius: 50%;
 
-  transition: 0.3s ease;
-}
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
 
-.footer-socials a svg {
-  width: 15px;
-  height: 15px;
+  transition: 0.3s ease;
 }
 
 .footer-socials a:hover {
