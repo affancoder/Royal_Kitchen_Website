@@ -961,8 +961,11 @@
 .stats-heading h2 {
   margin-top: 12px;
   color: #ffffff;
-  font-size: 34px;
-  font-weight: 500;
+  font-size: 44px;
+  font-weight: 400;
+  font-family: "Lily Script One", system-ui;
+  font-style: normal;
+  letter-spacing: 3px;
 }
 
 .stats-heading h2 span {
