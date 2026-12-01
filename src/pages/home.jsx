@@ -379,7 +379,7 @@ const Home = () => {
         </div>
       </section>
 
-      {/* SECTION 9: OUR SERVICES */}
+      {/* SECTION 8: OUR SERVICES */}
       <section className="home-services-section">
         <div className="home-services-heading">
           <span>WHAT WE OFFER</span>
@@ -456,6 +456,74 @@ const Home = () => {
           </Link>
         </div>
       </section>
+
+      
+{/* OUR HERITAGE & CRAFT */}
+<section className="royal-heritage-section" id="royal-heritage">
+
+  <div className="royal-heritage-container">
+
+    <div className="royal-heritage-heading">
+      <span className="royal-heritage-eyebrow">
+        OUR HERITAGE &amp; CRAFT
+      </span>
+
+      <h2 className="royal-heritage-title">
+        Crafting Culinary Royalty
+        <span> Since 2012</span>
+      </h2>
+
+      <div className="royal-heritage-divider">
+        <span>✦</span>
+      </div>
+
+      <p className="royal-heritage-tagline">
+        Creating Memorable Culinary Experiences
+      </p>
+    </div>
+
+    <div className="royal-heritage-content">
+
+      <div className="royal-heritage-item">
+        <span className="royal-heritage-number">01</span>
+
+        <h3>The Art of Fine Dining</h3>
+
+        <p>
+          Discover the perfect blend of culinary creativity,
+          authentic flavours and elegant presentation.
+          Every experience is thoughtfully crafted to make
+          every occasion memorable.
+        </p>
+      </div>
+
+      <div className="royal-heritage-item">
+        <span className="royal-heritage-number">02</span>
+
+        <h3>Our Commitment to Culinary Excellence</h3>
+
+        <p>
+          From carefully selected ingredients to exceptional
+          preparation, we believe every detail matters.
+          Our passion for quality and hospitality defines
+          everything we create.
+        </p>
+      </div>
+
+    </div>
+
+    <div className="royal-heritage-bottom">
+      <span>YOUR TABLE AWAITS</span>
+
+      <Link to="/reservation" className="royal-heritage-link">
+        Experience Royal Dining <span>→</span>
+      </Link>
+    </div>
+
+  </div>
+</section>
+
+      
     </main>
   );
 };
