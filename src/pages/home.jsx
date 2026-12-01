@@ -1,6 +1,17 @@
 import { Link } from "react-router-dom";
 import "../css/home.css";
 
+// Images Import
+import chef from "../assets/banner/chef.png";
+import paneerTikka from "../assets/food/paneer-tikka.jpg";
+import chickenbiryani from "../assets/food/chickenbiryani.jpg";
+import butterChicken from "../assets/food/butterChicken.jpg";
+import dumBiryani from "../assets/food/dumbiryani.jpg";
+import vegMomo from "../assets/food/veg-momo.jpg";
+import restaurantDining from "../assets/banner/restaurant-dining.jpg";
+import cateringService from "../assets/banner/catering-service.jpg";
+import eventCelebration from "../assets/banner/event-celebration.jpg";
+
 const Home = () => {
   return (
     <main className="home-page">
@@ -32,7 +43,7 @@ const Home = () => {
         <div className="heritage-container">
           {/* IMAGE */}
           <div className="heritage-image">
-            <img src="/images/banner/chef.png" alt="Royal dining experience" />
+            <img src={chef} alt="Royal dining experience" />
           </div>
 
           {/* CONTENT */}
@@ -66,7 +77,251 @@ const Home = () => {
         </div>
       </section>
 
-      {/* SECTION 3: SIGNATURE SPECIALTIES */}
+      {/* SECTION 3: UNRIVALED HOSPITALITY */}
+      <section className="hospitality-section">
+        <div className="hospitality-heading">
+          <span className="hospitality-eyebrow">Unrivaled Hospitality</span>
+
+          <h2>
+            Tailored Culinary Royalty
+            <br />
+            For Your Grand Events
+          </h2>
+
+          <div className="hospitality-divider"></div>
+
+          <p>
+            Whether an intimate private dining experience or a lavish wedding
+            banquet of 1000+ guests, our master chefs and globe-trotter staff
+            curate unforgettable moments.
+          </p>
+        </div>
+
+        <div className="hospitality-grid">
+          {/* CARD 1 */}
+          <div className="hospitality-card">
+            <div className="hospitality-icon">
+              <span>⚒</span>
+            </div>
+
+            <span className="hospitality-category">In-House Fine Dining</span>
+
+            <h3>
+              Private Chef &amp;
+              <br />
+              Table Reservations
+            </h3>
+
+            <p>
+              Exclusive dining in our VIP private chambers or your estate.
+              Features custom multi-course menus crafted by our master chef
+              paired with vintage wines by expert sommeliers.
+            </p>
+
+            <Link to="/reservation" className="hospitality-button">
+              Reserve Private Suite
+            </Link>
+          </div>
+
+          {/* CARD 2 */}
+          <div className="hospitality-card">
+            <div className="hospitality-icon">
+              <span>♥</span>
+            </div>
+
+            <span className="hospitality-category">Grand Celebrations</span>
+
+            <h3>
+              Grand Wedding &amp;
+              <br />
+              Event Catering
+            </h3>
+
+            <p>
+              Turn your dream wedding into a royal feast. Custom multi-cuisine
+              menus, live interactive cooking stations, carved ice sculptures,
+              and silver banquet plating.
+            </p>
+
+            <Link to="/services" className="hospitality-button featured">
+              Planning Wedding Feast
+            </Link>
+          </div>
+
+          {/* CARD 3 */}
+          <div className="hospitality-card">
+            <div className="hospitality-icon">
+              <span>▤</span>
+            </div>
+
+            <span className="hospitality-category">VIP Corporate</span>
+
+            <h3>
+              Corporate Banquets
+              <br />
+              &amp; Galas
+            </h3>
+
+            <p>
+              High-profile executive dinners, product launches, and gala award
+              nights. Impeccable timing, branded gourmet platters, and discreet
+              executive service.
+            </p>
+
+            <Link to="/contact" className="hospitality-button">
+              Request Corporate Quest
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 4: ROYAL KITCHEN STATISTICS */}
+      <section className="royal-stats-section">
+        <div className="royal-stats-grid">
+          <div className="royal-stat">
+            <h2>
+              4.9 <span>★</span>
+            </h2>
+            <p>2,400+ Royal Guests</p>
+          </div>
+
+          <div className="royal-stat">
+            <h2>
+              35 <span>+</span>
+            </h2>
+            <p>MasterChefs</p>
+          </div>
+
+          <div className="royal-stat">
+            <h2>
+              100<span>%</span>
+            </h2>
+            <p>Organic &amp; Artisanal</p>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 5: ROYAL EXPERIENCE HIGHLIGHTS */}
+      <section className="royal-highlights-section">
+        <div className="royal-highlights-grid">
+          {/* CARD 1 */}
+          <div className="royal-highlight-card">
+            <div className="royal-highlight-icon">★</div>
+            <h3>Imperial Ambiance</h3>
+            <p>
+              Step into a realm of timeless elegance with crystal chandeliers,
+              hand-carved furnishings, and exquisite design.
+            </p>
+          </div>
+
+          {/* CARD 2 */}
+          <div className="royal-highlight-card">
+            <div className="royal-highlight-icon">▤</div>
+            <h3>Chef-Curated Dishes</h3>
+            <p>
+              Experience exquisite culinary artistry, using select ingredients
+              and recipes that blend heritage recipes with modern culinary art.
+            </p>
+          </div>
+
+          {/* CARD 3 */}
+          <div className="royal-highlight-card">
+            <div className="royal-highlight-icon">♛</div>
+            <h3>Bespoke Royal Catering</h3>
+            <p>
+              Transform your grand celebrations into regal spectacles with
+              attentive service and custom-crafted lavish menus.
+            </p>
+          </div>
+
+          {/* CARD 4 */}
+          <div className="royal-highlight-card">
+            <div className="royal-highlight-icon">♜</div>
+            <h3>Handpicked Reserve Cellar</h3>
+            <p>
+              Complement your meal with rare vintage wines and hand-selected
+              premium collections curated by master sommeliers.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 6: SIGNATURE CULINARY DELIGHTS */}
+      <section className="signature-section">
+        <div className="signature-heading">
+          <span className="signature-badge">★ A Feast Fit For Royalty</span>
+
+          <h2>
+            Our Signature Culinary
+            <br />
+            Delights
+          </h2>
+
+          <div className="signature-divider"></div>
+
+          <p>
+            Handcrafted using gold-leaf accents, saffron infusions, artisanal
+            cuts, and organic heritage spices.
+          </p>
+        </div>
+
+        <div className="signature-categories">
+          <button className="signature-category active">All Dishes</button>
+          <button className="signature-category">Chef Specials</button>
+          <button className="signature-category">Royale Biryani</button>
+          <button className="signature-category">Imperial Dessert</button>
+          <button className="signature-category">Spicy Curries</button>
+          <button className="signature-category signature-category-wide">
+            Exquite catering &amp; Platters
+          </button>
+        </div>
+
+        <div className="signature-food-grid">
+          {/* DUM BIRYANI */}
+          <div className="signature-food-card">
+            <div className="signature-food-image">
+              <img src={dumBiryani} alt="Dum Biryani" />
+              <span className="signature-food-star">★</span>
+            </div>
+
+            <div className="signature-food-content">
+              <div className="signature-food-title">
+                <h3>Dum Biryani</h3>
+                <Link to="/menu">View More</Link>
+              </div>
+
+              <p>
+                Aged long-grain basmati rice dum-cooked with saffron, aromatic
+                spices, tender meat, and herbs for a rich, flavourful
+                experience.
+              </p>
+            </div>
+          </div>
+
+          {/* VEG MOMO */}
+          <div className="signature-food-card">
+            <div className="signature-food-image">
+              <img src={vegMomo} alt="Veg Momo" />
+              <span className="signature-food-star">★</span>
+            </div>
+
+            <div className="signature-food-content">
+              <div className="signature-food-title">
+                <h3>Veg Momo</h3>
+                <Link to="/menu">View More</Link>
+              </div>
+
+              <p>
+                Veg Momos are steamed dumplings of fresh and flavorful
+                vegetables, served with a selection of delicious signature
+                dipping sauces.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 8: SIGNATURE SPECIALTIES */}
       <section className="specialties-section">
         <div className="specialties-heading">
           <span className="specialties-label">OUR SPECIALTIES</span>
@@ -85,7 +340,7 @@ const Home = () => {
           {/* FOOD CARD 1 */}
           <div className="specialty-card">
             <div className="specialty-image">
-              <img src="/images/food/paneer-tikka.jpg" alt="Paneer Tikka" />
+              <img src={paneerTikka} alt="Paneer Tikka" />
             </div>
 
             <div className="specialty-info">
@@ -100,10 +355,7 @@ const Home = () => {
           {/* FOOD CARD 2 */}
           <div className="specialty-card">
             <div className="specialty-image">
-              <img
-                src="/images/food/chickenbiryani.jpg"
-                alt="Chicken Biryani"
-              />
+              <img src={chickenbiryani} alt="Chicken Biryani" />
             </div>
 
             <div className="specialty-info">
@@ -116,7 +368,7 @@ const Home = () => {
           {/* FOOD CARD 3 */}
           <div className="specialty-card">
             <div className="specialty-image">
-              <img src="/images/food/butterChicken.jpg" alt="Butter Chicken" />
+              <img src={butterChicken} alt="Butter Chicken" />
             </div>
 
             <div className="specialty-info">
@@ -134,7 +386,7 @@ const Home = () => {
         </div>
       </section>
 
-      {/* SECTION 4: OUR SERVICES */}
+      {/* SECTION 9: OUR SERVICES */}
       <section className="home-services-section">
         <div className="home-services-heading">
           <span>WHAT WE OFFER</span>
@@ -151,10 +403,7 @@ const Home = () => {
           {/* SERVICE 1 */}
           <div className="home-service-card">
             <div className="home-service-image">
-              <img
-                src="/images/banner/restaurant-dining.jpg"
-                alt="Restaurant dining"
-              />
+              <img src={restaurantDining} alt="Restaurant dining" />
             </div>
 
             <div className="home-service-content">
@@ -170,10 +419,7 @@ const Home = () => {
           {/* SERVICE 2 */}
           <div className="home-service-card">
             <div className="home-service-image">
-              <img
-                src="/images/banner/catering-service.jpg"
-                alt="Catering service"
-              />
+              <img src={cateringService} alt="Catering service" />
             </div>
 
             <div className="home-service-content">
@@ -189,10 +435,7 @@ const Home = () => {
           {/* SERVICE 3 */}
           <div className="home-service-card">
             <div className="home-service-image">
-              <img
-                src="/images/banner/event-celebration.jpg"
-                alt="Event celebration"
-              />
+              <img src={eventCelebration} alt="Event celebration" />
             </div>
 
             <div className="home-service-content">

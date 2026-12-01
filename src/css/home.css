@@ -19,7 +19,7 @@
   align-items: center;
   justify-content: center;
 
-  background-image: url("/public/images/banner/HomeHeroBg.png");
+  background-image: url("../assets/banner/HomeHeroBg.png");
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -226,9 +226,13 @@
 .heritage-content h2 {
   color: #ffffff;
   font-size: clamp(30px, 4vw, 48px);
-  font-weight: 600;
   line-height: 1.2;
+  letter-spacing: 3px;
   margin-bottom: 20px;
+  font-weight: 400;
+  font-family: "Lily Script One", system-ui;
+  font-style: normal;
+  letter-spacing: 3px;
 }
 
 .heritage-content h2 span {
@@ -321,8 +325,604 @@
   }
 }
 
+/* SECTION 3: UNRIVALED HOSPITALITY */
+
+.hospitality-section {
+  width: 100%;
+  padding: 65px 6% 75px;
+  background: #000;
+  color: #fff;
+}
+
+.hospitality-heading {
+  max-width: 850px;
+  margin: 0 auto 38px;
+  text-align: center;
+}
+
+.hospitality-eyebrow {
+  display: block;
+  color: #cca402;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.hospitality-heading h2 {
+  color: #fff;
+  font-size: clamp(25px, 3.5vw, 46px);
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 0;
+  font-family: "Lily Script One", system-ui;
+  font-style: normal;
+  letter-spacing: 3px;
+}
+
+.hospitality-divider {
+  width: 125px;
+  height: 1px;
+  background: #cca402;
+  margin: 15px auto;
+}
+
+.hospitality-heading p {
+  max-width: 780px;
+  margin: 0 auto;
+  color: #c5c5c5;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.hospitality-grid {
+  max-width: 1150px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.hospitality-card {
+  min-height: 280px;
+  padding: 18px 17px 16px;
+  border: 1px solid rgba(204, 164, 2, 0.65);
+  border-radius: 13px;
+  background: #030303;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition:
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.hospitality-card:hover {
+  border-color: #cca402;
+  transform: translateY(-4px);
+}
+
+.hospitality-icon {
+  width: 37px;
+  height: 37px;
+  border: 1px solid #cca402;
+  border-radius: 7px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #cca402;
+  font-size: 26px;
+  margin-bottom: 13px;
+}
+
+.hospitality-category {
+  color: #cca402;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+.hospitality-card h3 {
+  color: #fff;
+  font-size: clamp(15px, 1.6vw, 19px);
+  font-weight: 600;
+  line-height: 1.35;
+  margin: 0 0 9px;
+}
+
+.hospitality-card p {
+  color: #c2c2c2;
+  font-size: 14px;
+  line-height: 1.45;
+  margin: 0 0 17px;
+  flex: 1;
+}
+
+.hospitality-button {
+  min-height: 34px;
+  padding: 8px 15px;
+  border: 1px solid #cca402;
+  border-radius: 25px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  color: #cca402;
+  background: transparent;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.hospitality-button:hover,
+.hospitality-button.featured {
+  background: #cca402;
+  color: #000;
+}
+
+.hospitality-button.featured:hover {
+  background: #fff;
+  border-color: #fff;
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+  .hospitality-section {
+    padding: 55px 5%;
+  }
+
+  .hospitality-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .hospitality-card {
+    min-height: 285px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 520px) {
+  .hospitality-section {
+    padding: 45px 7%;
+  }
+
+  .hospitality-heading {
+    margin-bottom: 28px;
+  }
+
+  .hospitality-heading h2 {
+    font-size: 25px;
+  }
+
+  .hospitality-heading p {
+    font-size: 10px;
+  }
+
+  .hospitality-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .hospitality-card {
+    min-height: 265px;
+    padding: 18px;
+  }
+
+  .hospitality-card h3 {
+    font-size: 18px;
+  }
+
+  .hospitality-card p {
+    font-size: 12px;
+  }
+}
+
+
+/* SECTION 4: ROYAL KITCHEN STATISTICS */
+
+.royal-stats-section {
+  width: 100%;
+  padding: 25px 6% 35px;
+  background: #000;
+}
+
+.royal-stats-grid {
+  max-width: 1050px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+}
+
+.royal-stat h2 {
+  color: #CCA402;
+  font-size: clamp(27px, 3vw, 36px);
+  font-weight: 800;
+  line-height: 1;
+  margin: 0 0 5px;
+  
+}
+
+.royal-stat h2 span {
+  font-size: 0.8em;
+}
+
+.royal-stat p {
+  color: #777;
+  font-size: 12px;
+  font-weight: 500;
+  margin: 0;
+}
+
+@media (max-width: 520px) {
+  .royal-stats-section {
+    padding: 25px 4% 30px;
+  }
+
+  .royal-stats-grid {
+    gap: 8px;
+  }
+
+  .royal-stat h2 {
+    font-size: 25px;
+  }
+
+  .royal-stat p {
+    font-size: 9px;
+  }
+}
+
+
+/* SECTION 5: ROYAL EXPERIENCE HIGHLIGHTS */
+
+.royal-highlights-section {
+  width: 100%;
+  padding: 20px 6% 45px;
+  background: #000;
+  color: #fff;
+}
+
+.royal-highlights-grid {
+  max-width: 1050px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 28px;
+}
+
+.royal-highlight-card {
+  min-height: 145px;
+  padding: 13px 17px;
+  border: 1px solid rgba(204, 164, 2, 0.55);
+  border-radius: 12px;
+  background: #000;
+  transition: border-color 0.3s ease,
+              transform 0.3s ease;
+}
+
+.royal-highlight-card:hover {
+  border-color: #CCA402;
+  transform: translateY(-3px);
+}
+
+.royal-highlight-icon {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #CCA402;
+  border-radius: 7px;
+  color: #CCA402;
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.royal-highlight-card h3 {
+  color: #fff;
+  font-size: 24px;
+  margin: 0 0 9px;
+  line-height: 1.2;
+  font-family: "Kaushan Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+.royal-highlight-card p {
+  color: #c5c5c5;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+  max-width: 95%;
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+  .royal-highlights-section {
+    padding: 20px 5% 40px;
+  }
+
+  .royal-highlights-grid {
+    gap: 13px;
+  }
+
+  .royal-highlight-card {
+    padding: 13px;
+  }
+
+  .royal-highlight-card h3 {
+    font-size: 18px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 520px) {
+  .royal-highlights-section {
+    padding: 15px 6% 35px;
+  }
+
+  .royal-highlights-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .royal-highlight-card {
+    min-height: 135px;
+    padding: 15px;
+  }
+}
+
+
+/* SECTION 6: SIGNATURE CULINARY DELIGHTS */
+
+.signature-section {
+  width: 100%;
+  padding: 20px 6% 55px;
+  background: #000;
+  color: #fff;
+}
+
+.signature-heading {
+  max-width: 850px;
+  margin: 0 auto 20px;
+  text-align: center;
+}
+
+.signature-badge {
+  display: inline-block;
+  padding: 5px 14px;
+  border: 1px solid rgba(204, 164, 2, 0.7);
+  border-radius: 20px;
+  color: #CCA402;
+  font-size: 10px;
+  margin-bottom: 10px;
+}
+
+.signature-heading h2 {
+  color: #fff;
+  font-size: clamp(25px, 3.5vw, 44px);
+  line-height: 1.2;
+  margin: 0;
+  font-weight: 400;
+  font-family: "Lily Script One", system-ui;
+  font-style: normal;
+  letter-spacing: 3px;
+}
+
+.signature-divider {
+  width: 75%;
+  height: 1px;
+  background: rgba(204, 164, 2, 0.65);
+  margin: 12px auto 8px;
+}
+
+.signature-heading p {
+  color: #c5c5c5;
+  font-size: 10px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* CATEGORY PILLS */
+
+.signature-categories {
+  max-width: 850px;
+  margin: 18px auto 22px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.signature-category {
+  padding: 6px 13px;
+  border: 1px solid rgba(204, 164, 2, 0.65);
+  border-radius: 20px;
+  background: transparent;
+  color: #fff;
+  font-size: 10px;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.signature-category.active,
+.signature-category:hover {
+  background: #CCA402;
+  color: #000;
+  border-color: #CCA402;
+}
+
+.signature-category-wide {
+  flex-basis: auto;
+}
+
+/* FOOD CARDS */
+
+.signature-food-grid {
+  max-width: 1050px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 35px;
+}
+
+.signature-food-card {
+  overflow: hidden;
+  border: 1px solid rgba(204, 164, 2, 0.65);
+  border-radius: 13px;
+  background: #030303;
+  transition: border-color 0.3s ease,
+              transform 0.3s ease;
+}
+
+.signature-food-card:hover {
+  border-color: #CCA402;
+  transform: translateY(-3px);
+}
+
+.signature-food-image {
+  position: relative;
+  width: 100%;
+  height: 205px;
+  overflow: hidden;
+}
+
+.signature-food-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.signature-food-card:hover .signature-food-image img {
+  transform: scale(1.05);
+}
+
+.signature-food-star {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #CCA402;
+  border-radius: 7px;
+  color: #CCA402;
+  background: rgba(0, 0, 0, 0.5);
+  font-size: 19px;
+}
+
+.signature-food-content {
+  padding: 12px 16px 15px;
+}
+
+.signature-food-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 5px;
+}
+
+.signature-food-title h3 {
+  color: #fff;
+  font-family: "Brush Script MT", "Segoe Script", cursive;
+  font-size: 23px;
+  font-style: italic;
+  font-weight: 500;
+  margin: 0;
+}
+
+.signature-food-title a {
+  flex-shrink: 0;
+  padding: 4px 12px;
+  border: 1px solid #CCA402;
+  border-radius: 20px;
+  color: #CCA402;
+  text-decoration: none;
+  font-size: 9px;
+  transition: all 0.3s ease;
+}
+
+.signature-food-title a:hover {
+  background: #CCA402;
+  color: #000;
+}
+
+.signature-food-content p {
+  color: #c5c5c5;
+  font-size: 10px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+  .signature-section {
+    padding: 20px 5% 45px;
+  }
+
+  .signature-food-grid {
+    gap: 18px;
+  }
+
+  .signature-food-image {
+    height: 175px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 520px) {
+  .signature-section {
+    padding: 15px 6% 40px;
+  }
+
+  .signature-heading h2 {
+    font-size: 26px;
+  }
+
+  .signature-divider {
+    width: 90%;
+  }
+
+  .signature-categories {
+    gap: 7px;
+  }
+
+  .signature-category {
+    font-size: 9px;
+    padding: 6px 10px;
+  }
+
+  .signature-food-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .signature-food-image {
+    height: 220px;
+  }
+
+  .signature-food-title h3 {
+    font-size: 22px;
+  }
+}
+
+
 /* =================================
-   SECTION 3: SIGNATURE SPECIALTIES
+   SECTION 7: SIGNATURE SPECIALTIES
 ================================= */
 
 .specialties-section {
@@ -348,7 +948,9 @@
 .specialties-heading h2 {
   margin: 15px 0;
   font-size: clamp(30px, 4vw, 45px);
-  font-weight: 600;
+  font-weight: 400;
+  font-family: "Lily Script One", system-ui;
+  font-style: normal;
 }
 
 .specialties-heading h2 span {
@@ -523,7 +1125,6 @@
   }
 }
 
-
 /* =================================
    SECTION 4: OUR SERVICES
 ================================= */
@@ -542,7 +1143,7 @@
 }
 
 .home-services-heading > span {
-  color: #CCA402;
+  color: #cca402;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 3px;
@@ -551,11 +1152,13 @@
 .home-services-heading h2 {
   margin: 15px 0;
   font-size: clamp(30px, 4vw, 45px);
-  font-weight: 600;
+  font-weight: 400;
+  font-family: "Lily Script One", system-ui;
+  font-style: normal;
 }
 
 .home-services-heading h2 strong {
-  color: #CCA402;
+  color: #cca402;
 }
 
 .home-services-heading p {
@@ -581,12 +1184,14 @@
   background: #191919;
   border: 1px solid rgba(204, 164, 2, 0.2);
   overflow: hidden;
-  transition: transform 0.3s ease, border-color 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease;
 }
 
 .home-service-card:hover {
   transform: translateY(-7px);
-  border-color: #CCA402;
+  border-color: #cca402;
 }
 
 /* SERVICE IMAGE */
@@ -616,7 +1221,7 @@
 }
 
 .home-service-content h3 {
-  color: #CCA402;
+  color: #cca402;
   font-size: 20px;
   margin-bottom: 12px;
 }
@@ -638,7 +1243,7 @@
 }
 
 .home-service-content a:hover {
-  color: #CCA402;
+  color: #cca402;
 }
 
 /* VIEW SERVICES BUTTON */
@@ -657,7 +1262,7 @@
   padding: 12px 28px;
   border-radius: 30px;
 
-  background: #CCA402;
+  background: #cca402;
   color: #000000;
 
   font-size: 13px;
@@ -713,4 +1318,3 @@
     font-size: 18px;
   }
 }
-
