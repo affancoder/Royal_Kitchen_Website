@@ -1,0 +1,81 @@
+
+/* =========================================
+   ROYAL KITCHEN — BACK TO TOP BUTTON
+========================================= */
+
+.royal-back-top {
+  position: fixed;
+  right: 28px;
+  bottom: 28px;
+  z-index: 9999;
+
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #CCA402;
+  color: #000000;
+  border: 1px solid #CCA402;
+  border-radius: 50%;
+
+  cursor: pointer;
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+
+  transform: translateY(20px) scale(0.8);
+
+  transition:
+    opacity 0.35s ease,
+    visibility 0.35s ease,
+    transform 0.35s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.royal-back-top-visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0) scale(1);
+}
+
+.royal-back-top:hover {
+  background: #000000;
+  color: #CCA402;
+  box-shadow: 0 0 18px rgba(204, 164, 2, 0.45);
+  transform: translateY(-5px) scale(1.05);
+}
+
+.royal-back-top svg {
+  transition: transform 0.3s ease;
+}
+
+.royal-back-top:hover svg {
+  transform: translateY(-3px);
+}
+
+.royal-back-top:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 4px;
+}
+
+@media (max-width: 768px) {
+  .royal-back-top {
+    right: 18px;
+    bottom: 20px;
+    width: 43px;
+    height: 43px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .royal-back-top,
+  .royal-back-top svg {
+    transition: none;
+  }
+}
