@@ -5,6 +5,7 @@ import Footer from "./components/Footer";
 import BackToTop from "./components/BackToTop";
 
 import Home from "./pages/home";
+import Menu from "./pages/Menu";
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
 
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/menu" element={<Menu />} />
       </Routes>
 
       <BackToTop />

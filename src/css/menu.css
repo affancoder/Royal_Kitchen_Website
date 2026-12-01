@@ -1,0 +1,130 @@
+
+/* =========================================
+   ROYAL MENU — HERO SECTION
+========================================= */
+
+.royal-menu-hero {
+  position: relative;
+  width: 100%;
+  height: clamp(340px, 66.4vw, 680px);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-image: url("../assets/food/menu.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  overflow: hidden;
+}
+
+.royal-menu-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.514);
+}
+
+.royal-menu-hero-content {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: 950px;
+  padding: 25px;
+
+  text-align: center;
+  color: #ffffff;
+}
+
+.royal-menu-hero-subtitle {
+  display: block;
+  margin-bottom: 18px;
+
+  color: #CCA402;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.royal-menu-hero-content h1 {
+  margin-bottom: 18px;
+
+  color: #ffffff;
+  font-size: clamp(30px, 4.2vw, 56px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.royal-menu-hero-content h1 span {
+  color: #CCA402;
+}
+
+.royal-menu-hero-content p {
+  max-width: 650px;
+  margin: 0 auto 28px;
+
+  color: #eeeeee;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.royal-menu-hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 150px;
+  padding: 13px 25px;
+
+  background: #CCA402;
+  border: 1px solid #CCA402;
+
+  color: #000000;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+.royal-menu-hero-button:hover {
+  background: transparent;
+  color: #CCA402;
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+  .royal-menu-hero {
+    height: 65vw;
+    min-height: 380px;
+    max-height: 550px;
+  }
+
+  .royal-menu-hero-content {
+    padding: 20px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  .royal-menu-hero {
+    height: 420px;
+    background-position: center;
+  }
+
+  .royal-menu-hero-content h1 {
+    font-size: 31px;
+  }
+
+  .royal-menu-hero-content p {
+    font-size: 13px;
+  }
+
+  .royal-menu-hero-button {
+    min-width: 135px;
+  }
+}
