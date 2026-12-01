@@ -921,6 +921,178 @@
 }
 
 
+/* =========================================
+   ROYAL KITCHEN STATISTICS
+========================================= */
+
+.stats-section {
+  width: 100%;
+  padding: 75px 6%;
+  background: linear-gradient(
+    180deg,
+    #080808 0%,
+    #11100a 50%,
+    #080808 100%
+  );
+  border-top: 1px solid rgba(204, 164, 2, 0.2);
+  border-bottom: 1px solid rgba(204, 164, 2, 0.2);
+}
+
+.stats-container {
+  max-width: 1150px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* HEADING */
+
+.stats-heading {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.stats-heading > span {
+  color: #cca402;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.stats-heading h2 {
+  margin-top: 12px;
+  color: #ffffff;
+  font-size: 34px;
+  font-weight: 500;
+}
+
+.stats-heading h2 span {
+  color: #cca402;
+}
+
+.stats-heading p {
+  margin-top: 10px;
+  color: #a9a9a9;
+  font-size: 13px;
+}
+
+/* GRID */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+/* INDIVIDUAL STAT */
+
+.stat-card {
+  position: relative;
+  padding: 20px 24px;
+  text-align: center;
+}
+
+.stat-card:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 20%;
+  right: 0;
+  height: 60%;
+  width: 1px;
+  background: rgba(204, 164, 2, 0.4);
+}
+
+.stat-number {
+  color: #cca402;
+  font-size: 43px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.stat-number span {
+  font-size: 27px;
+}
+
+.stat-card h3 {
+  margin-top: 13px;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.stat-card p {
+  max-width: 210px;
+  margin: 9px auto 0;
+  color: #999999;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 850px) {
+  .stats-section {
+    padding: 65px 5%;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 30px;
+  }
+
+  .stat-card:nth-child(2)::after {
+    display: none;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .stats-section {
+    padding: 50px 20px;
+  }
+
+  .stats-heading {
+    margin-bottom: 30px;
+  }
+
+  .stats-heading h2 {
+    font-size: 27px;
+  }
+
+  .stats-heading p {
+    font-size: 12px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 22px;
+  }
+
+  .stat-card {
+    padding: 15px 10px;
+  }
+
+  .stat-number {
+    font-size: 34px;
+  }
+
+  .stat-number span {
+    font-size: 21px;
+  }
+
+  .stat-card h3 {
+    font-size: 13px;
+  }
+
+  .stat-card p {
+    font-size: 11px;
+  }
+}
+
+
 /* =================================
    SECTION 7: SIGNATURE SPECIALTIES
 ================================= */

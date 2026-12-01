@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import "../css/home.css";
@@ -17,8 +16,7 @@ import chickenbiryani from "../assets/food/chickenbiryani.jpg";
 import butterChicken from "../assets/food/butterChicken.jpg";
 
 const Home = () => {
-  const [activeFoodCategory, setActiveFoodCategory] =
-    useState("All Dishes");
+  const [activeFoodCategory, setActiveFoodCategory] = useState("All Dishes");
 
   const foodCategories = [
     "All Dishes",
@@ -338,6 +336,51 @@ const Home = () => {
         </div>
       </section>
 
+
+{/* SECTION 7: ROYAL KITCHEN STATISTICS */}
+<section className="stats-section">
+  <div className="stats-container">
+
+    <div className="stats-heading">
+      <span>OUR LEGACY IN NUMBERS</span>
+      <h2>Excellence Beyond <span>Numbers</span></h2>
+      <p>
+        A tradition of quality, passion and royal hospitality.
+      </p>
+    </div>
+
+    <div className="stats-grid">
+
+      <div className="stat-card">
+        <div className="stat-number">10<span>+</span></div>
+        <h3>Years of Excellence</h3>
+        <p>Dedicated to exceptional culinary experiences</p>
+      </div>
+
+      <div className="stat-card">
+        <div className="stat-number">500<span>+</span></div>
+        <h3>Events Catered</h3>
+        <p>Making every celebration truly memorable</p>
+      </div>
+
+      <div className="stat-card">
+        <div className="stat-number">1000<span>+</span></div>
+        <h3>Happy Customers</h3>
+        <p>Building lasting relationships through food</p>
+      </div>
+
+      <div className="stat-card">
+        <div className="stat-number">50<span>+</span></div>
+        <h3>Signature Dishes</h3>
+        <p>Crafted with passion and finest ingredients</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
       {/* SECTION 8: SIGNATURE SPECIALTIES */}
       <section className="specialties-section">
         <div className="specialties-heading">
@@ -362,9 +405,7 @@ const Home = () => {
 
             <div className="specialty-info">
               <h3>Paneer Tikka</h3>
-              <p>
-                Perfectly marinated paneer grilled with aromatic spices.
-              </p>
+              <p>Perfectly marinated paneer grilled with aromatic spices.</p>
               <Link to="/menu">Explore Menu →</Link>
             </div>
           </div>
@@ -429,8 +470,8 @@ const Home = () => {
               <h3>Restaurant Dining</h3>
 
               <p>
-                Enjoy delicious food, elegant ambience and warm hospitality
-                with every visit.
+                Enjoy delicious food, elegant ambience and warm hospitality with
+                every visit.
               </p>
 
               <Link to="/services">Explore Service →</Link>
@@ -465,8 +506,8 @@ const Home = () => {
               <h3>Event Celebrations</h3>
 
               <p>
-                Celebrate your special moments with beautiful arrangements
-                and unforgettable food.
+                Celebrate your special moments with beautiful arrangements and
+                unforgettable food.
               </p>
 
               <Link to="/services">Explore Service →</Link>
