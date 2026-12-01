@@ -1,5 +1,6 @@
 
 import { Link } from "react-router-dom";
+import { FaFacebookF, FaInstagram, FaYoutube } from "react-icons/fa";
 import "../css/footer.css";
 
 const Footer = () => {
@@ -78,7 +79,7 @@ const Footer = () => {
               rel="noopener noreferrer"
               aria-label="Facebook"
             >
-              f
+              <FaFacebookF />
             </a>
 
             <a
@@ -87,7 +88,7 @@ const Footer = () => {
               rel="noopener noreferrer"
               aria-label="Instagram"
             >
-              IG
+              <FaInstagram />
             </a>
 
             <a
@@ -96,7 +97,7 @@ const Footer = () => {
               rel="noopener noreferrer"
               aria-label="YouTube"
             >
-              ▶
+              <FaYoutube />
             </a>
           </div>
         </div>
