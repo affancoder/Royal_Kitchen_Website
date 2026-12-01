@@ -10,10 +10,6 @@ import restaurantDining from "../assets/banner/restaurant-dining.jpg";
 import cateringService from "../assets/banner/catering-service.jpg";
 import eventCelebration from "../assets/banner/event-celebration.jpg";
 
-// Specialty Images
-import paneerTikka from "../assets/food/paneer-tikka.jpg";
-import chickenbiryani from "../assets/food/chickenbiryani.jpg";
-import butterChicken from "../assets/food/butterChicken.jpg";
 
 const Home = () => {
   const [activeFoodCategory, setActiveFoodCategory] = useState("All Dishes");
@@ -336,113 +332,54 @@ const Home = () => {
         </div>
       </section>
 
-
-{/* SECTION 7: ROYAL KITCHEN STATISTICS */}
-<section className="stats-section">
-  <div className="stats-container">
-
-    <div className="stats-heading">
-      <span>OUR LEGACY IN NUMBERS</span>
-      <h2>Excellence Beyond <span>Numbers</span></h2>
-      <p>
-        A tradition of quality, passion and royal hospitality.
-      </p>
-    </div>
-
-    <div className="stats-grid">
-
-      <div className="stat-card">
-        <div className="stat-number">10<span>+</span></div>
-        <h3>Years of Excellence</h3>
-        <p>Dedicated to exceptional culinary experiences</p>
-      </div>
-
-      <div className="stat-card">
-        <div className="stat-number">500<span>+</span></div>
-        <h3>Events Catered</h3>
-        <p>Making every celebration truly memorable</p>
-      </div>
-
-      <div className="stat-card">
-        <div className="stat-number">1000<span>+</span></div>
-        <h3>Happy Customers</h3>
-        <p>Building lasting relationships through food</p>
-      </div>
-
-      <div className="stat-card">
-        <div className="stat-number">50<span>+</span></div>
-        <h3>Signature Dishes</h3>
-        <p>Crafted with passion and finest ingredients</p>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-
-      {/* SECTION 8: SIGNATURE SPECIALTIES */}
-      <section className="specialties-section">
-        <div className="specialties-heading">
-          <span className="specialties-label">OUR SPECIALTIES</span>
-
-          <h2>
-            A Taste of <span>Royalty</span>
-          </h2>
-
-          <p>
-            Discover our chef's selection of delicious creations, prepared with
-            passion and the finest ingredients.
-          </p>
-        </div>
-
-        <div className="specialties-grid">
-          {/* FOOD CARD 1 */}
-          <div className="specialty-card">
-            <div className="specialty-image">
-              <img src={paneerTikka} alt="Paneer Tikka" />
-            </div>
-
-            <div className="specialty-info">
-              <h3>Paneer Tikka</h3>
-              <p>Perfectly marinated paneer grilled with aromatic spices.</p>
-              <Link to="/menu">Explore Menu →</Link>
-            </div>
+      {/* SECTION 7: ROYAL KITCHEN STATISTICS */}
+      <section className="stats-section">
+        <div className="stats-container">
+          <div className="stats-heading">
+            <span>OUR LEGACY IN NUMBERS</span>
+            <h2>
+              Excellence Beyond <span>Numbers</span>
+            </h2>
+            <p>A tradition of quality, passion and royal hospitality.</p>
           </div>
 
-          {/* FOOD CARD 2 */}
-          <div className="specialty-card">
-            <div className="specialty-image">
-              <img src={chickenbiryani} alt="Chicken Biryani" />
+          <div className="stats-grid">
+            <div className="stat-card">
+              <div className="stat-number">
+                10<span>+</span>
+              </div>
+              <h3>Years of Excellence</h3>
+              <p>Dedicated to exceptional culinary experiences</p>
             </div>
 
-            <div className="specialty-info">
-              <h3>Chicken Biryani</h3>
-              <p>Fragrant basmati rice layered with flavorful chicken.</p>
-              <Link to="/menu">Explore Menu →</Link>
+            <div className="stat-card">
+              <div className="stat-number">
+                500<span>+</span>
+              </div>
+              <h3>Events Catered</h3>
+              <p>Making every celebration truly memorable</p>
+            </div>
+
+            <div className="stat-card">
+              <div className="stat-number">
+                1000<span>+</span>
+              </div>
+              <h3>Happy Customers</h3>
+              <p>Building lasting relationships through food</p>
+            </div>
+
+            <div className="stat-card">
+              <div className="stat-number">
+                50<span>+</span>
+              </div>
+              <h3>Signature Dishes</h3>
+              <p>Crafted with passion and finest ingredients</p>
             </div>
           </div>
-
-          {/* FOOD CARD 3 */}
-          <div className="specialty-card">
-            <div className="specialty-image">
-              <img src={butterChicken} alt="Butter Chicken" />
-            </div>
-
-            <div className="specialty-info">
-              <h3>Butter Chicken</h3>
-              <p>Rich, creamy and deliciously spiced North Indian curry.</p>
-              <Link to="/menu">Explore Menu →</Link>
-            </div>
-          </div>
-        </div>
-
-        <div className="specialties-action">
-          <Link to="/menu" className="specialties-button">
-            View Full Menu
-          </Link>
         </div>
       </section>
+
+      
 
       {/* SECTION 9: OUR SERVICES */}
       <section className="home-services-section">
