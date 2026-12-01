@@ -4,8 +4,12 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import BackToTop from "./components/BackToTop";
 
+// Pages
 import Home from "./pages/home";
 import Menu from "./pages/Menu";
+import About from "./pages/About";
+import Services from "./pages/Services";
+import Contact from "./pages/Contact"; 
 
 function App() {
   return (
@@ -16,6 +20,9 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/menu" element={<Menu />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/services" element={<Services />} />
+        <Route path="/contact" element={<Contact />} />
       </Routes>
 
       <BackToTop />

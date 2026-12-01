@@ -1,0 +1,137 @@
+
+/* =========================================
+   ROYAL KITCHEN - ABOUT US HERO
+========================================= */
+
+.royal-about-hero {
+  position: relative;
+  width: 100%;
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+
+  background-image: url("../assets/banner/about.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.royal-about-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.88) 0%,
+    rgba(0, 0, 0, 0.65) 50%,
+    rgba(0, 0, 0, 0.35) 100%
+  );
+}
+
+.royal-about-hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1200px;
+  padding: 100px 50px;
+  text-align: center;
+}
+
+.royal-about-hero-subtitle {
+  display: block;
+  margin-bottom: 22px;
+
+  color: #CCA402;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 4px;
+}
+
+.royal-about-hero-content h1 {
+  color: #fff;
+  font-size: clamp(38px, 5vw, 68px);
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 22px;
+}
+
+.royal-about-hero-content h1 span {
+  color: #CCA402;
+}
+
+.royal-about-hero-content p {
+  max-width: 700px;
+  margin: 0 auto 35px;
+
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.royal-about-hero-button {
+  display: inline-block;
+  padding: 15px 34px;
+
+  background: #CCA402;
+  color: #000;
+  border: 1px solid #CCA402;
+  border-radius: 3px;
+
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-decoration: none;
+
+  transition: all 0.35s ease;
+}
+
+.royal-about-hero-button:hover {
+  background: transparent;
+  color: #CCA402;
+  transform: translateY(-3px);
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+  .royal-about-hero {
+    min-height: 520px;
+  }
+
+  .royal-about-hero-content {
+    padding: 80px 25px;
+  }
+
+  .royal-about-hero-subtitle {
+    font-size: 11px;
+    letter-spacing: 3px;
+  }
+
+  .royal-about-hero-content p {
+    font-size: 15px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .royal-about-hero {
+    min-height: 450px;
+  }
+
+  .royal-about-hero-content {
+    padding: 65px 20px;
+  }
+
+  .royal-about-hero-content h1 {
+    font-size: 38px;
+  }
+
+  .royal-about-hero-content p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .royal-about-hero-button {
+    padding: 13px 25px;
+  }
+}
