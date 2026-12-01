@@ -723,7 +723,7 @@
 
 .signature-heading p {
   color: #c5c5c5;
-  font-size: 10px;
+  font-size: 14px;
   line-height: 1.5;
   margin: 0;
 }
@@ -746,7 +746,7 @@
   border-radius: 20px;
   background: transparent;
   color: #fff;
-  font-size: 10px;
+  font-size: 15px;
   white-space: nowrap;
   cursor: pointer;
   transition: all 0.3s ease;
@@ -836,9 +836,8 @@
 
 .signature-food-title h3 {
   color: #fff;
-  font-family: "Brush Script MT", "Segoe Script", cursive;
-  font-size: 23px;
-  font-style: italic;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif "Segoe Script", cursive;
+  font-size: 26px;
   font-weight: 500;
   margin: 0;
 }
@@ -850,7 +849,7 @@
   border-radius: 20px;
   color: #CCA402;
   text-decoration: none;
-  font-size: 9px;
+  font-size: 14px;
   transition: all 0.3s ease;
 }
 
@@ -861,7 +860,7 @@
 
 .signature-food-content p {
   color: #c5c5c5;
-  font-size: 10px;
+  font-size: 16px;
   line-height: 1.5;
   margin: 0;
 }
