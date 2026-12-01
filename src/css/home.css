@@ -66,7 +66,7 @@
 }
 
 .hero-content h1 span {
-  color: #CCA402;
+  color: #cca402;
 }
 
 /* DESCRIPTION */
@@ -91,11 +91,11 @@
   min-width: 145px;
   padding: 11px 25px;
 
-  background: #CCA402;
+  background: #cca402;
   color: #000000;
 
   border-radius: 30px;
-  border: 1px solid #CCA402;
+  border: 1px solid #cca402;
 
   text-decoration: none;
   font-size: 13px;
@@ -163,3 +163,554 @@
     font-size: 12px;
   }
 }
+
+/* =================================
+   SECTION 2: ROYAL HERITAGE
+================================= */
+
+.heritage-section {
+  width: 100%;
+  padding: 85px 6%;
+  background: #000000;
+  color: #ffffff;
+}
+
+.heritage-container {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 65px;
+}
+
+/* IMAGE */
+
+.heritage-image {
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+  border: 2px solid rgba(204, 164, 2, 0.45);
+  border-radius: 18px;
+}
+
+.heritage-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.heritage-image:hover img {
+  transform: scale(1.04);
+}
+
+/* CONTENT */
+
+.heritage-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.heritage-label {
+  color: #cca402;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.heritage-content h2 {
+  color: #ffffff;
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.heritage-content h2 span {
+  color: #cca402;
+}
+
+.heritage-divider {
+  width: 65px;
+  height: 2px;
+  background: #cca402;
+  margin-bottom: 22px;
+}
+
+.heritage-content p {
+  color: #bdbdbd;
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+/* BUTTON */
+
+.heritage-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-top: 15px;
+  padding: 12px 25px;
+
+  background: #cca402;
+  color: #000000;
+
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+
+  transition: all 0.3s ease;
+}
+
+.heritage-button:hover {
+  background: #ffffff;
+  transform: translateY(-3px);
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+  .heritage-section {
+    padding: 65px 6%;
+  }
+
+  .heritage-container {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .heritage-image {
+    height: 350px;
+  }
+
+  .heritage-content h2 {
+    font-size: 36px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  .heritage-section {
+    padding: 45px 5%;
+  }
+
+  .heritage-image {
+    height: 260px;
+  }
+
+  .heritage-content h2 {
+    font-size: 30px;
+  }
+
+  .heritage-content p {
+    font-size: 13px;
+  }
+
+  .heritage-button {
+    padding: 11px 21px;
+    font-size: 12px;
+  }
+}
+
+/* =================================
+   SECTION 3: SIGNATURE SPECIALTIES
+================================= */
+
+.specialties-section {
+  width: 100%;
+  padding: 85px 6%;
+  background: #101010;
+  color: #ffffff;
+}
+
+.specialties-heading {
+  max-width: 650px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.specialties-label {
+  color: #cca402;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.specialties-heading h2 {
+  margin: 15px 0;
+  font-size: clamp(30px, 4vw, 45px);
+  font-weight: 600;
+}
+
+.specialties-heading h2 span {
+  color: #cca402;
+}
+
+.specialties-heading p {
+  color: #bdbdbd;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* FOOD GRID */
+
+.specialties-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+/* FOOD CARD */
+
+.specialty-card {
+  background: #191919;
+  border: 1px solid rgba(204, 164, 2, 0.2);
+  overflow: hidden;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.specialty-card:hover {
+  transform: translateY(-7px);
+  border-color: #cca402;
+}
+
+/* FOOD IMAGE */
+
+.specialty-image {
+  width: 100%;
+  height: 230px;
+  overflow: hidden;
+}
+
+.specialty-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.specialty-card:hover .specialty-image img {
+  transform: scale(1.06);
+}
+
+/* FOOD DETAILS */
+
+.specialty-info {
+  padding: 23px;
+}
+
+.specialty-info Link {
+  display: flex;
+  justify-content: center;
+  align-items: space-between;
+}
+
+.specialty-info h3 {
+  color: #cca402;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.specialty-info p {
+  color: #bdbdbd;
+  font-size: 13px;
+  line-height: 1.7;
+  min-height: 44px;
+  margin-bottom: 18px;
+}
+
+.specialty-info a {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.specialty-info a:hover {
+  color: #cca402;
+}
+
+/* VIEW MENU BUTTON */
+
+.specialties-action {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.specialties-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 12px 28px;
+  border-radius: 30px;
+
+  background: #cca402;
+  color: #000000;
+
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+.specialties-button:hover {
+  background: #ffffff;
+  transform: translateY(-3px);
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+  .specialties-section {
+    padding: 65px 5%;
+  }
+
+  .specialties-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .specialty-image {
+    height: 190px;
+  }
+
+  .specialty-info {
+    padding: 17px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 520px) {
+  .specialties-section {
+    padding: 50px 5%;
+  }
+
+  .specialties-heading {
+    margin-bottom: 30px;
+  }
+
+  .specialties-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .specialty-image {
+    height: 230px;
+  }
+
+  .specialty-info h3 {
+    font-size: 18px;
+  }
+}
+
+
+/* =================================
+   SECTION 4: OUR SERVICES
+================================= */
+
+.home-services-section {
+  width: 100%;
+  padding: 85px 6%;
+  background: #000000;
+  color: #ffffff;
+}
+
+.home-services-heading {
+  max-width: 650px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.home-services-heading > span {
+  color: #CCA402;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.home-services-heading h2 {
+  margin: 15px 0;
+  font-size: clamp(30px, 4vw, 45px);
+  font-weight: 600;
+}
+
+.home-services-heading h2 strong {
+  color: #CCA402;
+}
+
+.home-services-heading p {
+  color: #bdbdbd;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* SERVICES GRID */
+
+.home-services-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+/* SERVICE CARD */
+
+.home-service-card {
+  background: #191919;
+  border: 1px solid rgba(204, 164, 2, 0.2);
+  overflow: hidden;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.home-service-card:hover {
+  transform: translateY(-7px);
+  border-color: #CCA402;
+}
+
+/* SERVICE IMAGE */
+
+.home-service-image {
+  width: 100%;
+  height: 235px;
+  overflow: hidden;
+}
+
+.home-service-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.home-service-card:hover .home-service-image img {
+  transform: scale(1.06);
+}
+
+/* SERVICE CONTENT */
+
+.home-service-content {
+  padding: 23px;
+}
+
+.home-service-content h3 {
+  color: #CCA402;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.home-service-content p {
+  color: #bdbdbd;
+  font-size: 13px;
+  line-height: 1.7;
+  min-height: 66px;
+  margin-bottom: 18px;
+}
+
+.home-service-content a {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.home-service-content a:hover {
+  color: #CCA402;
+}
+
+/* VIEW SERVICES BUTTON */
+
+.home-services-action {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.home-services-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 12px 28px;
+  border-radius: 30px;
+
+  background: #CCA402;
+  color: #000000;
+
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+.home-services-button:hover {
+  background: #ffffff;
+  transform: translateY(-3px);
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+  .home-services-section {
+    padding: 65px 5%;
+  }
+
+  .home-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .home-service-image {
+    height: 190px;
+  }
+
+  .home-service-content {
+    padding: 17px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 520px) {
+  .home-services-section {
+    padding: 50px 5%;
+  }
+
+  .home-services-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .home-service-image {
+    height: 230px;
+  }
+
+  .home-service-content h3 {
+    font-size: 18px;
+  }
+}
+
