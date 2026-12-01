@@ -1,3 +1,4 @@
+
 import { Link } from "react-router-dom";
 import "../css/footer.css";
 
@@ -12,12 +13,10 @@ const Footer = () => {
 
   return (
     <footer className="footer">
-
       <div className="footer-container">
 
         {/* BRAND */}
         <div className="footer-brand">
-
           <Link to="/" className="footer-logo-link">
             <img
               src="/images/logo/logo.png"
@@ -30,44 +29,35 @@ const Footer = () => {
             Elevate your senses with impeccable hospitality,
             exclusive private dining, and masterful catering.
           </p>
-
         </div>
 
         {/* QUICK LINKS */}
         <div className="footer-column">
-
           <h4>Quick Links</h4>
-
           <Link to="/">Home</Link>
           <Link to="/services">Catering Services</Link>
           <Link to="/menu">Dining</Link>
           <Link to="/about">About Us</Link>
           <Link to="/contact">Contact</Link>
-
         </div>
 
         {/* EXPLORE */}
         <div className="footer-column">
-
           <h4>Explore</h4>
-
           <a href="#location">Location</a>
           <Link to="/menu">Online</Link>
           <span>Licensed</span>
           <Link to="/terms">Terms & Policy</Link>
-
         </div>
 
         {/* NEWSLETTER */}
         <div className="footer-newsletter">
-
           <h4>Royal News Letter</h4>
 
           <form
             className="newsletter-form"
             onSubmit={handleSubscribe}
           >
-
             <input
               type="email"
               placeholder="Subscribe"
@@ -75,19 +65,13 @@ const Footer = () => {
               required
             />
 
-            <button type="submit">
-              Join
-            </button>
-
+            <button type="submit">Join</button>
           </form>
 
           {/* SOCIAL PLATFORMS */}
-          <h4 className="social-title">
-            Social Platforms
-          </h4>
+          <h4 className="social-title">Social Platforms</h4>
 
           <div className="footer-socials">
-
             <a
               href="https://www.facebook.com/"
               target="_blank"
@@ -114,24 +98,18 @@ const Footer = () => {
             >
               ▶
             </a>
-
           </div>
-
         </div>
-
       </div>
 
       {/* COPYRIGHT */}
       <div className="footer-bottom">
-
         <p>
           © 2026 The Royal Kitchen & Caterer.
           All Rights Reserved.
           Crafted for Regal Dining Experiences.
         </p>
-
       </div>
-
     </footer>
   );
 };
