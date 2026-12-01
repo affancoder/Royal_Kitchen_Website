@@ -1,18 +1,42 @@
+
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import "../css/home.css";
 
-// Images Import
+import { foodData } from "../data/foodData";
+
+// Banner Images
 import chef from "../assets/banner/chef.png";
-import paneerTikka from "../assets/food/paneer-tikka.jpg";
-import chickenbiryani from "../assets/food/chickenbiryani.jpg";
-import butterChicken from "../assets/food/butterChicken.jpg";
-import dumBiryani from "../assets/food/dumbiryani.jpg";
-import vegMomo from "../assets/food/veg-momo.jpg";
 import restaurantDining from "../assets/banner/restaurant-dining.jpg";
 import cateringService from "../assets/banner/catering-service.jpg";
 import eventCelebration from "../assets/banner/event-celebration.jpg";
 
+// Specialty Images
+import paneerTikka from "../assets/food/paneer-tikka.jpg";
+import chickenbiryani from "../assets/food/chickenbiryani.jpg";
+import butterChicken from "../assets/food/butterChicken.jpg";
+
 const Home = () => {
+  const [activeFoodCategory, setActiveFoodCategory] =
+    useState("All Dishes");
+
+  const foodCategories = [
+    "All Dishes",
+    "Chef Specials",
+    "Royale Biryani",
+    "Imperial Dessert",
+    "Spicy Curries",
+    "Exquisite Catering & Platters",
+  ];
+
+  const filteredFoods = foodData.filter((food) => {
+    if (activeFoodCategory === "All Dishes") {
+      return food.type === "veg" || food.type === "non-veg";
+    }
+
+    return food.category === activeFoodCategory;
+  });
+
   return (
     <main className="home-page">
       {/* HERO SECTION */}
@@ -41,12 +65,10 @@ const Home = () => {
       {/* SECTION 2: ROYAL HERITAGE */}
       <section className="heritage-section">
         <div className="heritage-container">
-          {/* IMAGE */}
           <div className="heritage-image">
             <img src={chef} alt="Royal dining experience" />
           </div>
 
-          {/* CONTENT */}
           <div className="heritage-content">
             <span className="heritage-label">OUR STORY</span>
 
@@ -265,59 +287,54 @@ const Home = () => {
           </p>
         </div>
 
+        {/* CATEGORY FILTERS */}
         <div className="signature-categories">
-          <button className="signature-category active">All Dishes</button>
-          <button className="signature-category">Chef Specials</button>
-          <button className="signature-category">Royale Biryani</button>
-          <button className="signature-category">Imperial Dessert</button>
-          <button className="signature-category">Spicy Curries</button>
-          <button className="signature-category signature-category-wide">
-            Exquite catering &amp; Platters
-          </button>
+          {foodCategories.map((category) => (
+            <button
+              key={category}
+              className={`signature-category ${
+                activeFoodCategory === category ? "active" : ""
+              } ${
+                category === "Exquisite Catering & Platters"
+                  ? "signature-category-wide"
+                  : ""
+              }`}
+              onClick={() => setActiveFoodCategory(category)}
+            >
+              {category}
+            </button>
+          ))}
         </div>
 
+        {/* DYNAMIC FOOD CARDS */}
         <div className="signature-food-grid">
-          {/* DUM BIRYANI */}
-          <div className="signature-food-card">
-            <div className="signature-food-image">
-              <img src={dumBiryani} alt="Dum Biryani" />
-              <span className="signature-food-star">★</span>
-            </div>
+          {filteredFoods.length > 0 ? (
+            filteredFoods.map((food) => (
+              <div className="signature-food-card" key={food.id}>
+                <div className="signature-food-image">
+                  <img src={food.image} alt={food.name} />
 
-            <div className="signature-food-content">
-              <div className="signature-food-title">
-                <h3>Dum Biryani</h3>
-                <Link to="/menu">View More</Link>
+                  {food.featured && (
+                    <span className="signature-food-star">★</span>
+                  )}
+                </div>
+
+                <div className="signature-food-content">
+                  <div className="signature-food-title">
+                    <h3>{food.name}</h3>
+
+                    <Link to="/menu">View More</Link>
+                  </div>
+
+                  <p>{food.description}</p>
+                </div>
               </div>
-
-              <p>
-                Aged long-grain basmati rice dum-cooked with saffron, aromatic
-                spices, tender meat, and herbs for a rich, flavourful
-                experience.
-              </p>
-            </div>
-          </div>
-
-          {/* VEG MOMO */}
-          <div className="signature-food-card">
-            <div className="signature-food-image">
-              <img src={vegMomo} alt="Veg Momo" />
-              <span className="signature-food-star">★</span>
-            </div>
-
-            <div className="signature-food-content">
-              <div className="signature-food-title">
-                <h3>Veg Momo</h3>
-                <Link to="/menu">View More</Link>
-              </div>
-
-              <p>
-                Veg Momos are steamed dumplings of fresh and flavorful
-                vegetables, served with a selection of delicious signature
-                dipping sauces.
-              </p>
-            </div>
-          </div>
+            ))
+          ) : (
+            <p className="signature-empty">
+              No items available in this category.
+            </p>
+          )}
         </div>
       </section>
 
@@ -345,9 +362,9 @@ const Home = () => {
 
             <div className="specialty-info">
               <h3>Paneer Tikka</h3>
-              <p>Perfectly marinated paneer grilled with aromatic spices.</p>
-              <div className="Link"></div>
-              <Link to="/menu">Explore Menu →</Link>
+              <p>
+                Perfectly marinated paneer grilled with aromatic spices.
+              </p>
               <Link to="/menu">Explore Menu →</Link>
             </div>
           </div>
@@ -390,9 +407,11 @@ const Home = () => {
       <section className="home-services-section">
         <div className="home-services-heading">
           <span>WHAT WE OFFER</span>
+
           <h2>
             Exceptional <strong>Services</strong>
           </h2>
+
           <p>
             From memorable dining experiences to grand celebrations, we bring
             exceptional hospitality to every occasion.
@@ -408,10 +427,12 @@ const Home = () => {
 
             <div className="home-service-content">
               <h3>Restaurant Dining</h3>
+
               <p>
-                Enjoy delicious food, elegant ambience and warm hospitality with
-                every visit.
+                Enjoy delicious food, elegant ambience and warm hospitality
+                with every visit.
               </p>
+
               <Link to="/services">Explore Service →</Link>
             </div>
           </div>
@@ -424,10 +445,12 @@ const Home = () => {
 
             <div className="home-service-content">
               <h3>Premium Catering</h3>
+
               <p>
                 Make your celebrations special with curated menus and
                 professional catering services.
               </p>
+
               <Link to="/services">Explore Service →</Link>
             </div>
           </div>
@@ -440,10 +463,12 @@ const Home = () => {
 
             <div className="home-service-content">
               <h3>Event Celebrations</h3>
+
               <p>
-                Celebrate your special moments with beautiful arrangements and
-                unforgettable food.
+                Celebrate your special moments with beautiful arrangements
+                and unforgettable food.
               </p>
+
               <Link to="/services">Explore Service →</Link>
             </div>
           </div>
