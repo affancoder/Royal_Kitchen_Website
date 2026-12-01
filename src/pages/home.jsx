@@ -379,8 +379,6 @@ const Home = () => {
         </div>
       </section>
 
-      
-
       {/* SECTION 9: OUR SERVICES */}
       <section className="home-services-section">
         <div className="home-services-heading">
